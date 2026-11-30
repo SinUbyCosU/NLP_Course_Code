@@ -15,6 +15,7 @@ Understanding how words are organized by meaning in WordNet:
 - Working with lemmas and parts of speech
 ```python
 import nltk
+
 from nltk.corpus import wordnet as wn
 
 # Get all meanings of a word
