@@ -8,7 +8,6 @@ This repository documents my journey learning NLP fundamentals through practical
 ## Repo Walkthrough
 ### Day 1: Synsets Basics ([Word_Net_1.py](Word_Net_1.py))
 **Exploring WordNet's lexical database**
-
 Understanding how words are organized by meaning in WordNet:
 - Synsets (synonym sets) - grouping words with similar meanings
 - Accessing definitions, examples, and word relationships
