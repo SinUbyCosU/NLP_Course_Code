@@ -33,7 +33,6 @@ Learning how to automatically identify the grammatical role of each word:
 - Implementing NLTK's POS tagger
 - Analyzing the Brown corpus for ambiguous words
 - Understanding why context matters in language
-
 ```python
 text = nltk.word_tokenize("she sells seashells on the seashore")
 tagged = nltk.pos_tag(text)
